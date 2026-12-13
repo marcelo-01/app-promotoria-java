@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contagem de estoque · App Promotoria</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topo">
+    <div class="topo-titulo">App Promotoria</div>
+    <nav class="menu">
+        <a href="index.html" class="ativo">Clientes</a>
+        <a href="envios.html">Envios</a>
+        <a href="sugestao.html">Sugestão de pedido</a>
+        <a href="cadastros.html">Cadastros</a>
+    </nav>
+</header>
+
+<main class="conteudo">
+    <div id="mensagem" class="mensagem escondido"></div>
+
+    <h1 id="titulo">Contar estoque</h1>
+    <p id="subtitulo" class="texto-fraco">Carregando...</p>
+    <p class="texto-fraco">
+        Digite as caixas fechadas e as unidades soltas de cada produto.
+        Produto deixado em branco não é enviado.
+    </p>
+
+    <div id="lista-produtos"></div>
+</main>
+
+<div id="barra-envio" class="barra-fixa">
+    <div class="barra-fixa-conteudo">
+        <a id="link-voltar" class="botao botao-secundario" href="index.html">Voltar</a>
+        <div id="resumo" class="resumo texto-fraco"></div>
+        <button id="botao-enviar" class="botao">Enviar contagem</button>
+    </div>
+</div>
+
+<script src="js/comum.js"></script>
+<script src="js/contagem.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+# Opcional: sobe só o PostgreSQL num contêiner, para quem não quer instalar o banco.
+#   docker compose up -d
+services:
+  postgres:
+    image: postgres:17
+    container_name: promotoria-postgres
+    environment:
+      POSTGRES_DB: promotoria
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - promotoria-dados:/var/lib/postgresql/data
+
+volumes:
+  promotoria-dados:

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cadastros · App Promotoria</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topo">
+    <div class="topo-titulo">App Promotoria</div>
+    <nav class="menu">
+        <a href="index.html">Clientes</a>
+        <a href="envios.html">Envios</a>
+        <a href="sugestao.html">Sugestão de pedido</a>
+        <a href="cadastros.html" class="ativo">Cadastros</a>
+    </nav>
+</header>
+
+<main class="conteudo">
+    <div id="mensagem" class="mensagem escondido"></div>
+
+    <h1>Cadastros</h1>
+
+    <!-- ===== Clientes ===== -->
+    <section class="cartao">
+        <h2 style="margin-top: 0">Clientes</h2>
+        <form id="form-cliente" class="formulario">
+            <label>Nome
+                <input id="cliente-nome" maxlength="120" required>
+            </label>
+            <label>CNPJ (opcional)
+                <input id="cliente-cnpj" maxlength="18" inputmode="numeric" placeholder="só números">
+            </label>
+            <div class="acoes">
+                <button type="submit" id="cliente-salvar" class="botao">Cadastrar cliente</button>
+                <button type="button" id="cliente-cancelar" class="botao botao-secundario escondido">Cancelar</button>
+            </div>
+        </form>
+
+        <table class="tabela">
+            <thead>
+            <tr><th>Nome</th><th>CNPJ</th><th></th></tr>
+            </thead>
+            <tbody id="tabela-clientes"></tbody>
+        </table>
+    </section>
+
+    <!-- ===== Produtos ===== -->
+    <section class="cartao">
+        <h2 style="margin-top: 0">Produtos</h2>
+        <form id="form-produto" class="formulario">
+            <label>Nome
+                <input id="produto-nome" maxlength="120" required>
+            </label>
+            <label>Unidades por caixa
+                <input id="produto-unidades" type="number" min="1" step="1" value="1" required>
+            </label>
+            <div class="acoes">
+                <button type="submit" id="produto-salvar" class="botao">Cadastrar produto</button>
+                <button type="button" id="produto-cancelar" class="botao botao-secundario escondido">Cancelar</button>
+            </div>
+        </form>
+
+        <table class="tabela">
+            <thead>
+            <tr><th>Nome</th><th>Un. por caixa</th><th></th></tr>
+            </thead>
+            <tbody id="tabela-produtos"></tbody>
+        </table>
+    </section>
+</main>
+
+<script src="js/comum.js"></script>
+<script src="js/cadastros.js"></script>
+</body>
+</html>

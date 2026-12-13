@@ -1,0 +1,431 @@
+/* ===== Base ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background: #f2f4f8;
+    color: #1f2933;
+    font-size: 16px;
+}
+
+a {
+    color: #1565c0;
+}
+
+h1 {
+    margin: 0 0 4px;
+    font-size: 1.5rem;
+}
+
+h2 {
+    font-size: 1.15rem;
+    margin: 24px 0 8px;
+}
+
+.escondido {
+    display: none !important;
+}
+
+.texto-fraco {
+    color: #616e7c;
+    font-size: 0.9rem;
+}
+
+.vazio {
+    background: #e4e7eb;
+    color: #52606d;
+    padding: 16px;
+    border-radius: 10px;
+}
+
+/* ===== Topo e menu ===== */
+.topo {
+    background: #1565c0;
+    color: #fff;
+    padding: 12px 16px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.topo-titulo {
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.menu {
+    display: flex;
+    gap: 4px;
+    overflow-x: auto;
+}
+
+.menu a {
+    color: #dbe7f7;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 8px 8px 0 0;
+    white-space: nowrap;
+    font-size: 0.95rem;
+}
+
+.menu a.ativo {
+    background: #f2f4f8;
+    color: #1565c0;
+    font-weight: 600;
+}
+
+.conteudo {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 16px 16px 110px;
+}
+
+/* ===== Mensagens ===== */
+.mensagem {
+    padding: 12px 16px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    font-weight: 500;
+}
+
+.mensagem.sucesso {
+    background: #e3f4e6;
+    color: #1e6b2b;
+}
+
+.mensagem.erro {
+    background: #fde4e4;
+    color: #a61b1b;
+}
+
+.aviso {
+    background: #fff4dc;
+    color: #8a5a00;
+    padding: 12px 16px;
+    border-radius: 10px;
+}
+
+/* ===== Cartões ===== */
+.cartao {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+}
+
+.selo {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.selo-ok {
+    background: #e3f4e6;
+    color: #1e6b2b;
+}
+
+.selo-aviso {
+    background: #fff4dc;
+    color: #8a5a00;
+}
+
+/* ===== Botões ===== */
+.botao {
+    display: inline-block;
+    border: none;
+    background: #1565c0;
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+.botao:hover {
+    background: #0d4f9e;
+}
+
+.botao:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.botao-secundario {
+    background: #e4e7eb;
+    color: #1f2933;
+}
+
+.botao-secundario:hover {
+    background: #cbd2d9;
+}
+
+.botao-perigo {
+    background: #fff;
+    color: #c62828;
+    border: 1px solid #f0b4b4;
+}
+
+.botao-perigo:hover {
+    background: #fde4e4;
+}
+
+.botao-grande {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    font-size: 1.1rem;
+}
+
+.acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+/* ===== Campos ===== */
+input,
+select {
+    font: inherit;
+    padding: 10px 12px;
+    border: 1px solid #cbd2d9;
+    border-radius: 8px;
+    background: #fff;
+    width: 100%;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #90b8ea;
+    border-color: #1565c0;
+}
+
+label {
+    display: block;
+    font-size: 0.9rem;
+    color: #3e4c59;
+    font-weight: 600;
+}
+
+label input {
+    margin-top: 4px;
+}
+
+/* ===== Tela de clientes ===== */
+.busca {
+    margin-bottom: 16px;
+}
+
+.cliente-nome {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.cliente-situacao {
+    margin: 4px 0 12px;
+}
+
+/* ===== Tela de contagem ===== */
+.produto-nome {
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+
+.produto .campos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.produto input {
+    font-size: 1.4rem;
+    text-align: center;
+    font-weight: 700;
+}
+
+.produto-total {
+    margin-top: 8px;
+    color: #616e7c;
+    font-size: 0.9rem;
+}
+
+.produto.preenchido {
+    border-left: 5px solid #2e7d32;
+}
+
+.produto.preenchido .produto-total {
+    color: #1e6b2b;
+    font-weight: 600;
+}
+
+.barra-fixa {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: #fff;
+    box-shadow: 0 -2px 8px rgba(15, 23, 42, 0.12);
+    padding: 12px 16px;
+}
+
+.barra-fixa-conteudo {
+    max-width: 760px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.barra-fixa-conteudo .resumo {
+    flex: 1;
+}
+
+/* ===== Tela de envios ===== */
+.envio-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.envio-cliente {
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+details {
+    margin-top: 8px;
+}
+
+summary {
+    cursor: pointer;
+    color: #1565c0;
+    font-size: 0.9rem;
+}
+
+details ul {
+    margin: 8px 0 0;
+    padding-left: 20px;
+    font-size: 0.9rem;
+}
+
+/* ===== Sugestão de pedido ===== */
+.formula {
+    margin-top: 10px;
+    padding: 10px 12px;
+    background: #eef4fc;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    color: #24456b;
+}
+
+.linha-sugestao {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.linha-info {
+    flex: 1;
+}
+
+.campo-fator {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+    font-weight: 500;
+}
+
+.campo-fator input {
+    width: 80px;
+    margin: 0;
+    padding: 6px 8px;
+    text-align: center;
+}
+
+.linha-numero {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #9aa5b1;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.linha-numero.positivo {
+    color: #1565c0;
+}
+
+.linha-numero small {
+    font-size: 0.9rem;
+}
+
+.total-pedido {
+    margin-top: 16px;
+    padding: 16px;
+    background: #1565c0;
+    color: #fff;
+    border-radius: 12px;
+    font-size: 1.05rem;
+}
+
+/* ===== Cadastros ===== */
+.formulario {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 12px;
+    align-items: end;
+}
+
+.formulario .acoes {
+    grid-column: 1 / -1;
+    margin-top: 0;
+}
+
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+    font-size: 0.95rem;
+}
+
+.tabela th,
+.tabela td {
+    text-align: left;
+    padding: 10px 8px;
+    border-bottom: 1px solid #e4e7eb;
+}
+
+.tabela th {
+    color: #616e7c;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+}
+
+.tabela td.acoes-tabela {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.tabela .botao {
+    padding: 6px 10px;
+    font-size: 0.85rem;
+}
+
+@media (max-width: 520px) {
+    .formulario {
+        grid-template-columns: 1fr;
+    }
+}

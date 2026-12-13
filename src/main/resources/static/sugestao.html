@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sugestão de pedido · App Promotoria</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topo">
+    <div class="topo-titulo">App Promotoria</div>
+    <nav class="menu">
+        <a href="index.html">Clientes</a>
+        <a href="envios.html">Envios</a>
+        <a href="sugestao.html" class="ativo">Sugestão de pedido</a>
+        <a href="cadastros.html">Cadastros</a>
+    </nav>
+</header>
+
+<main class="conteudo">
+    <div id="mensagem" class="mensagem escondido"></div>
+
+    <h1>Sugestão de pedido</h1>
+    <p class="texto-fraco">Calculada com as duas últimas contagens do cliente.</p>
+
+    <label>Cliente
+        <select id="cliente">
+            <option value="">Carregando...</option>
+        </select>
+    </label>
+
+    <div id="resultado"></div>
+</main>
+
+<script src="js/comum.js"></script>
+<script src="js/sugestao.js"></script>
+</body>
+</html>
